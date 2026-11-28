@@ -1,41 +1,24 @@
 
-# Nmap - Network Scanning
+## Practical Lab 1: Localhost Scan
 
-## Objective
-Learn network scanning and service enumeration using Nmap.
+### Environment
+- OS: Kali Linux
+- Nmap: 7.99
+- Target: 127.0.0.1
 
-## Tool Used
-- Nmap
-- Kali Linux
+### Commands
+- nmap --version
+- nmap 127.0.0.1
+- nmap -sV 127.0.0.1
 
-## Concepts Learned
-- Host discovery
-- Open and closed ports
-- TCP scanning
-- Service version detection
-- Network reconnaissance
+### Findings
+- Host was up.
+- 1000 TCP ports were scanned.
+- All 1000 scanned ports were closed.
+- No open ports were identified.
+- No service versions were identified.
 
-## Commands Practised
-
-### 1. Check Nmap version
-nmap --version
-
-### 2. Scan localhost
-nmap 127.0.0.1
-
-### 3. Detect service versions
-nmap -sV 127.0.0.1
-
-## Lab Environment
-- Operating System: Kali Linux
-- Target: Localhost (127.0.0.1)
-
-## Findings
-To be updated after completing the practical lab.
-
-## Conclusion
-Learning the fundamentals of network scanning
-and service enumeration.
-
----
-All testing performed on my own system.
+### Conclusion
+Successfully performed a localhost scan
+and learned basic port scanning and
+service detection using Nmap.
