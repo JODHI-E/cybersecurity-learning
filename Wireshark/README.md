@@ -33,4 +33,4 @@ and identified DNS server communication,
 IPv4 records, IPv6 records and reverse lookups.
 
 ### Screenshot
-![DNS Analysis](screenshots/dns-analysis.png)
+![DNS Analysis](Screenshot/dns-analysis.png)
