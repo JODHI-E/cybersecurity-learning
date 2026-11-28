@@ -34,3 +34,29 @@ IPv4 records, IPv6 records and reverse lookups.
 
 ### Screenshot
 ![DNS Analysis](screenshots/dns-analysis.png)
+
+
+## Lab 2: ICMP Traffic Analysis
+
+### Objective
+Understand ICMP communication using Wireshark.
+
+### Command
+`ping -c 4 example.com`
+
+### Display Filter
+`icmp`
+
+### Observations
+- Identified ICMP Echo Request packets.
+- Identified ICMP Echo Reply packets.
+- Observed communication between source and destination.
+- Studied ICMP packet flow.
+
+### Conclusion
+Successfully captured and analysed ICMP
+Echo Request and Echo Reply packets.
+
+### Screenshot
+![ICMP Analysis](screenshots/icmp-analysis.png)
+
