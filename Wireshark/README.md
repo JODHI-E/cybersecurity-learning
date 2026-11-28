@@ -97,3 +97,92 @@ using Wireshark.
 
 ### Screenshot
 ![TCP Handshake](screenshots/tcp-three-way-handshake.png)
+
+
+# Wireshark - HTTP vs HTTPS Traffic Analysis
+
+## Objective
+Understand the differences between HTTP and HTTPS communication by capturing and analysing network traffic using Wireshark.
+
+## Tools Used
+- Kali Linux
+- Wireshark 4.6.6
+- cURL
+
+---
+
+## Lab 1: HTTP Traffic Analysis
+
+### Command
+```bash
+curl http://example.com
+```
+
+### Wireshark Display Filter
+```text
+http
+```
+
+### Observations
+- Captured HTTP communication.
+- Identified HTTP GET request.
+- Observed HTTP response.
+- Identified HTTP status code.
+- Observed readable HTTP headers and content.
+
+### Default Port
+80
+
+### Screenshot
+![HTTP Analysis](screenshots/http-analysis.png)
+
+---
+
+## Lab 2: HTTPS Traffic Analysis
+
+### Command
+```bash
+curl https://example.com
+```
+
+### Wireshark Display Filter
+```text
+tls
+```
+
+### Observations
+- Captured TLS communication.
+- Observed TLS Client Hello.
+- Observed TLS Server Hello.
+- Identified encrypted application data.
+- Understood the role of encryption in HTTPS.
+
+### Default Port
+443
+
+### Screenshot
+![HTTPS Analysis](screenshots/https-analysis.png)
+
+---
+
+## HTTP vs HTTPS Comparison
+
+| Feature | HTTP | HTTPS |
+|---|---|---|
+| Port | 80 | 443 |
+| Encryption | No | Yes |
+| Security | Less secure | More secure |
+| Protocol | HTTP | HTTP over TLS |
+| Data visibility | Readable application data | Encrypted application data |
+
+## Key Learnings
+- Difference between HTTP and HTTPS.
+- HTTP GET requests and responses.
+- TLS handshake basics.
+- Importance of encrypted communication.
+- Wireshark display filters.
+
+## Conclusion
+Successfully captured and analysed HTTP and HTTPS traffic using Wireshark and understood the importance of encryption in secure communication.
+
+All experiments were performed in my own authorised lab environment.
