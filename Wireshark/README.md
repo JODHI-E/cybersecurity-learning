@@ -60,3 +60,40 @@ Echo Request and Echo Reply packets.
 ### Screenshot
 ![ICMP Analysis](screenshots/icmp-analysis.png)
 
+
+# Wireshark - TCP Analysis
+
+## Lab 3: TCP Three-Way Handshake
+
+### Objective
+Understand how TCP establishes a connection.
+
+### Command
+curl http://example.com
+
+### Wireshark Display Filter
+tcp.port == 80
+
+### Observations
+
+**1. SYN**
+Client requests a TCP connection.
+
+**2. SYN-ACK**
+Server acknowledges the request.
+
+**3. ACK**
+Client confirms the connection.
+
+### HTTP Communication
+- HTTP GET request observed.
+- HTTP 200 OK response observed.
+- TCP connection termination observed.
+
+### Conclusion
+Successfully captured and analysed TCP
+connection establishment and HTTP communication
+using Wireshark.
+
+### Screenshot
+![TCP Handshake](screenshots/tcp-three-way-handshake.png)
