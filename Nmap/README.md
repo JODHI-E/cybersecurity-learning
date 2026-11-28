@@ -22,3 +22,21 @@
 Successfully performed a localhost scan
 and learned basic port scanning and
 service detection using Nmap.
+
+
+## Practical Lab Screenshots
+
+### 1. Nmap Version
+Command: `nmap --version`
+
+![Nmap Version](screenshots/Nmap%20Version.png)
+
+### 2. Localhost Scan
+Command: `nmap 127.0.0.1`
+
+![Localhost Scan](screenshots/localhost-scan.png)
+
+### 3. Open Port Detection
+Command: `nmap -sV -p 8000 127.0.0.1`
+
+![Open Port Detection](screenshots/open-port-detection.png)
