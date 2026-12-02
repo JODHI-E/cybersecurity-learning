@@ -40,3 +40,28 @@ Command: `nmap 127.0.0.1`
 Command: `nmap -sV -p 8000 127.0.0.1`
 
 ![Open Port Detection](screenshots/open-port-detection.png)
+
+---
+
+# Practical Lab 2: Open Port Detection
+
+## Command
+
+```bash
+nmap -sV -p 8000 127.0.0.1
+```
+
+## Findings
+
+- Port: 8000/tcp
+- State: Open
+- Service: HTTP
+- Version: SimpleHTTPServer 0.6
+- Technology: Python 3.14.6
+
+## Conclusion
+
+Successfully identified an open HTTP port on localhost
+and used Nmap service-version detection to identify
+the service running on port 8000.
+
