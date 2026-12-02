@@ -1,0 +1,20 @@
+# Phase 0: Offensive Security Lab Setup
+
+## Environment
+
+- OS: Kali Linux 2026.3
+- Hypervisor: VMware (to be verified)
+- RAM: 4 GB
+- CPU: 4 cores
+- Disk: 79 GB
+- Network: NAT (to be verified)
+
+## System Verification
+
+- [x] RAM verification
+- [x] CPU verification
+- [x] Disk verification
+- [x] Network interface verification
+- [ ] Internet connectivity
+- [ ] DNS resolution
+- [ ] HTTPS connectivity
